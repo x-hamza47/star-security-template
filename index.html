@@ -32,6 +32,8 @@
     <link rel="stylesheet" href="about.css" />
     <link rel="stylesheet" href="business.css" />
     <link rel="stylesheet" href="network.css" />
+    <link rel="stylesheet" href="testimonials.css" />
+    <link rel="stylesheet" href="contact.css" />
   </head>
   <body>
     <!-- NAVBAR -->
@@ -631,6 +633,72 @@
       </div>
     </div>
 
+    <section class="testimonials-section">
+  <div class="container">
+    <h2>What Our Clients Say</h2>
+
+    <!-- Swiper -->
+    <div class="swiper testimonialsSwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <p class="testimonial-text">"This company transformed our business. Their professionalism and support are unmatched!"</p>
+          <span class="testimonial-author">— John Doe</span>
+        </div>
+        <div class="swiper-slide">
+          <p class="testimonial-text">"A premium experience from start to finish. Highly recommended!"</p>
+          <span class="testimonial-author">— Jane Smith</span>
+        </div>
+        <div class="swiper-slide">
+          <p class="testimonial-text">"Innovative solutions and great communication. Our go-to partner now."</p>
+          <span class="testimonial-author">— Mike Johnson</span>
+        </div>
+        <div class="swiper-slide">
+          <p class="testimonial-text">"Top-notch service with incredible results. We couldn’t be happier."</p>
+          <span class="testimonial-author">— Emily Davis</span>
+        </div>
+      </div>
+      <!-- Pagination -->
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact-section">
+  <div class="container">
+    <h2 class="text-center">Contact Us</h2>
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="contact-card">
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Your Name">
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" placeholder="Your Email">
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="5" placeholder="Your Message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 Your Company. All Rights Reserved.</p>
+  <div>
+    <a href="#">Facebook</a> |
+    <a href="#">Twitter</a> |
+    <a href="#">Instagram</a>
+  </div>
+</footer>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
@@ -667,5 +735,28 @@
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
     <script src="network.js"></script>
+    <script>
+var testimonialsSwiper = new Swiper(".testimonialsSwiper", {
+  slidesPerView: 1,
+  spaceBetween: 30,
+  loop: true,
+  pagination: {
+    el: ".testimonialsSwiper .swiper-pagination",
+    clickable: true,
+  },
+  autoplay: {
+    delay: 5000,
+    disableOnInteraction: false,
+  },
+  breakpoints: {
+    768: {
+      slidesPerView: 2,
+    },
+    1200: {
+      slidesPerView: 3,
+    }
+  }
+});
+</script>
   </body>
 </html>

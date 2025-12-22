@@ -183,3 +183,24 @@
   .nav-link:hover::after{
     width:100%;
   }
+
+  /* Footer */
+footer {
+  background: var(--color-bg-panel);
+  padding: 40px 0;
+  text-align: center;
+  margin-top: 80px;
+  border-top: 1px solid #2b016e;
+}
+
+footer a {
+  color: var(--accent);
+  text-decoration: none;
+  margin: 0 10px;
+  transition: all 0.3s;
+}
+
+footer a:hover {
+  color: #fff;
+  text-shadow: 0 0 10px var(--accent);
+}
